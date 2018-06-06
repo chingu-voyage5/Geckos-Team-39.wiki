@@ -9,11 +9,14 @@
 8.	Logged-in users can add new ideas to contribute to the ideas repository
 9.	Logged-in users get an error/notification message if their idea already exists
 10.	Users can contact admin if they think they got a false error
-11.	Logged-in users can mark the projects they are currently working on
-12.	Logged-in users can mark projects they have finished making or have an MVP ready
-13.	Logged-in users can include links to their implementation of a project idea in a separate ‘showcase’ page
-14.	Logged-in users can use a discussion board to discuss a project idea
-15.	Logged-in users looking for people to team up on a project idea can post their requirements on the ‘contributors or find-members’ page
+11.	Users can edit profile information
+12.	Users can edit 'find team members' details they posted
+13.	Users can edit idea details they posted
+14.	Logged-in users can mark the projects they are currently working on
+15.	Logged-in users can mark projects they have finished making or have an MVP ready
+16.	Logged-in users can include links to their implementation of a project idea in a separate ‘showcase’ page
+17.	Logged-in users can use a discussion board to discuss a project idea
+18.	Logged-in users looking for people to team up on a project idea can post their requirements on the ‘contributors or find-members’ page
 # MVP
 1.	Landing/Home page
 2.	Search page
