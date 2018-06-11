@@ -1,2 +1,2 @@
 # Workflow
-![App workflow](https://www.lucidchart.com/publicSegments/view/93a75a67-3112-461c-aab4-5a068f8c16a2/image.png)
+![App workflow](https://www.lucidchart.com/publicSegments/view/f2046db7-5d32-4ad4-b0ef-e02aa06044e7/image.png)
